@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Путешествий — Открой новые горизонты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">TravelDemo</a>
+            <nav class="nav">
+                <a href="#directions">Направления</a>
+                <a href="#about">О проекте</a>
+                <button id="contactBtn" class="btn btn-outline">Связаться</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Путешествия начинаются здесь</h1>
+                <p>Подборка лучших маршрутов для отдыха и приключений в любое время года.</p>
+                <a href="#directions" class="btn btn-primary">Выбрать тур</a>
+            </div>
+        </section>
+
+        <section id="directions" class="directions container">
+            <h2>Популярные направления</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="images/card1.jpg" alt="Горный пейзаж">
+                    <div class="card-body">
+                        <h3>Алтайские горы</h3>
+                        <p>Треккинг по живописным тропам, чистейшие озера и ночевки под звездным небом.</p>
+                        <button class="btn btn-primary book-btn" data-place="Алтайские горы">Забронировать</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/card2.jpg" alt="Морское побережье">
+                    <div class="card-body">
+                        <h3>Побережье Каспия</h3>
+                        <p>Теплое море, древние крепости, кавказское гостеприимство и вкусная кухня.</p>
+                        <button class="btn btn-primary book-btn" data-place="Побережье Каспия">Забронировать</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/card3.jpg" alt="Северное сияние">
+                    <div class="card-body">
+                        <h3>Кольский полуостров</h3>
+                        <p>Охота за северным сиянием, берег Северного Ледовитого океана и арктическая природа.</p>
+                        <button class="btn btn-primary book-btn" data-place="Кольский полуостров">Забронировать</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Почему выбирают нас</h2>
+                <p>Мы создаем удобные маршруты без лишней суеты. Все элементы на этой странице интерактивны и готовы к отслеживанию кликов в Яндекс Метрике.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 TravelDemo. Учебный проект для GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для интерактива -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h3 id="modalTitle">Оставить заявку</h3>
+            <p id="modalText">Введите ваш контакт, и мы подберем лучший вариант.</p>
+            <form id="bookingForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Ваш Email" required>
+                <button type="submit" class="btn btn-primary">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
